@@ -12,9 +12,8 @@ app.post('/organize', (req, res) => {
 
   const result = { today: [], thisWeek: [], later: [] };
 
-  const urgentWords = ['today', 'urgent', 'asap', 'due', 'submit', 'deadline', 'now'];
-  const weekWords = ['week', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday'];
-
+const urgentWords = ['today', 'urgent', 'asap', 'due', 'submit', 'deadline', 'now', 'assignment', 'exam', 'test', 'presentation', 'interview', 'meeting', 'call', 'pay', 'bill'];
+  const weekWords = ['week', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday', 'soon', 'project', 'appointment'];
   tasks.forEach(task => {
     const lower = task.toLowerCase();
     if (urgentWords.some(word => lower.includes(word))) {
