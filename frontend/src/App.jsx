@@ -47,6 +47,10 @@ function App() {
         onChange={(e) => setDump(e.target.value)}
         placeholder="submit assignment, call mom, buy groceries, finish project, book dentist..."
       />
+      <p style={styles.hint}>
+        💡 Tip: words like "today", "urgent", "submit", "assignment", or a day of the week (e.g. "Monday") help us sort your tasks more accurately.
+      </p>
+      <button onClick={handleSubmit} style={styles.mainButton}></button>
       <br />
       <button onClick={handleSubmit} style={styles.mainButton}>
         Organize My Thoughts
@@ -89,8 +93,18 @@ const styles = {
   },
   subtitle: {
     color: '#4a6b57',
-    marginTop: 40,
-  
+    marginTop: 0,
+    marginBottom: 24,
+    fontFamily: "'Caveat', cursive",
+    fontWeight: 500,
+    fontSize: 22,
+  },
+  hint: {
+    fontSize: 13,
+    color: '#6a8a76',
+    fontStyle: 'italic',
+    marginTop: -8,
+    marginBottom: 16,
   },
   soundButton: {
     background: '#c8e6c9',
