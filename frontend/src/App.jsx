@@ -7,7 +7,7 @@ function App() {
   const audioRef = useRef(null);
 
   const handleSubmit = async () => {
-    const res = await fetch('http://localhost:3001/organize', {
+    const res = await fetch('https://mindclear.onrender.com/organize', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ brainDump: dump })
