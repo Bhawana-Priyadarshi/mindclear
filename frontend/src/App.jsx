@@ -123,6 +123,8 @@ const styles = {
     backgroundColor: '#f4faf4',
     boxSizing: 'border-box',
      marginTop: 60,
+     color: '#2f4f3f',
+    colorScheme: 'light',
   },
   mainButton: {
     marginTop: 12,
